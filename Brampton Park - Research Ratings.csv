@@ -1,44 +1,92 @@
-Zip Code,Parks,Address,Litter on Ground,Garbage Bins,Grass & Landscaping,Walking Paths,Benches & Seating Areas,Playground & Playareas,Graffiti & Vandalism,Washrooms ,Final Rating,Thoughts
+﻿Zip Code,Parks,Address,Litter on Ground,Garbage Bins,Grass & Landscaping,Walking Paths,Benches & Seating Areas,Playground & Playareas,Graffiti & Vandalism,Washrooms ,Final Rating,Thoughts
 L7A,Creditview Sandalwood Park,"10510 Creditview Rd, Brampton ON L7A 3G2",9,9,9,9,9,9,9,8,8.9,"- A premier 100-acre flagship athletic facility featuring 2 elite cricket grounds, 4 soccer outfields, a lacrosse bowl, and ball hockey pads.
  - Showcases a massive fully accessible ADA multi-sensory playground and a high-volume splash pad network.
  - Paved multi-use trail loops contain clear sunset benches and integrate nicely into neighborhood corridors.
  - Permanent comfort stations provide clean washrooms though visitor lines can bottleneck during major tournament dates."
-L7A,Ahmadiyya Park,"340 Remembrance Rd, Brampton ON L7A 4J4",8,9,9,9,8,9,9,N/A,8.7,#NAME?
-L7A,Angus Morrison Park,"55 Aylesbury Dr, Brampton ON L7A 0G2",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L7A,Worthington Park,"75 Worthington Ave, Brampton ON L7A 2A3",8,8,9,8,8,7,9,N/A,8.1,#NAME?
-L7A,Armagh Park,"33 Donomore Dr, Brampton ON L7A 0S2",8,8,8,8,7,7,9,N/A,7.9,#NAME?
+L7A,Ahmadiyya Park,"340 Remembrance Rd, Brampton ON L7A 4J4",8,9,9,9,8,9,9,N/A,8.7,"- Official Brampton park data lists Skate Park and play area at/near 340 Remembrance Rd. This supports its role as an active recreation park.
+ - The project score of 8.7 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L7A,Angus Morrison Park,"55 Aylesbury Dr, Brampton ON L7A 0G2",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists play area at/near 55 Aylesbury Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L7A,Worthington Park,"75 Worthington Ave, Brampton ON L7A 2A3",8,8,9,8,8,7,9,N/A,8.1,"- Official Brampton park data lists Skate Park, Soccer Field, and play area at/near 0 Worthington Ave. This supports its role as an active recreation park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L7A,Armagh Park,"33 Donomore Dr, Brampton ON L7A 0S2",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists play area at/near 10 Haverty Trail. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L7A,Robert Post Park,"105 Buick Blvd, Brampton ON L7A 4M8",8,8,9,8,8,8,9,N/A,8.3,"- Washrooms: None.
  - Open 24 hours providing reliable outdoor fitness tracks and exercise corridors along Veterans Drive.
  - Play structures focus on younger child modules with modern high-safety plastic slides and sturdy frames.
  - Bench installations are positioned strategically under mature trees to afford clear shade protection in midsummer."
-L7A,Lola Park,"30 Lola Cres, Brampton ON L7A 4J6",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L7A,Upper Mount Pleasant Park,"90 Robert Parkinson Dr, Brampton ON L7A 4E5",8,8,8,9,8,7,8,N/A,8.0,#NAME?
+L7A,Lola Park,"30 Lola Cres, Brampton ON L7A 4J6",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists play area at/near 30 Lola Cres. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L7A,Upper Mount Pleasant Park,"90 Robert Parkinson Dr, Brampton ON L7A 4E5",8,8,8,9,8,7,8,N/A,8.0,"- Public name and address context place this as a recreational trail connection and Mount Pleasant neighbourhood setting at/near 90 Robert Parkinson Dr, Brampton ON L7A 4E5. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around walking paths.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L7A,Burnt Elm Park,"45 Burnt Elm Dr, Brampton ON L7A 1T8",8,8,9,8,8,8,9,N/A,8.3,"- Washrooms: None.
  - Spans across 4.9 acres of clean landscaping featuring an outdoor asphalt basketball court and shade shelters.
  - Playground elements feature elite modern climbing nets, high-safety creative slides, and thick protective mulch layers.
  - Open design lines bring high visibility from surrounding residential roads, keeping vandalism behavior at zero."
-L7A,Trincomalee Park,"60 Iguana Trail, Brampton ON L7A 0A9",8,8,9,9,8,8,9,N/A,8.4,#NAME?
-L7A,Cassie Campbell Community Park,"1050 Sandalwood Pkwy W, Brampton ON L7A 0K9",8,9,9,9,9,9,9,8,8.8,#NAME?
-L6Z,Heart Lake Conservation Park,"10815 Heart Lake Rd, Brampton ON L6Z 0B3",9,8,8,8,8,9,8,8,8.3,#NAME?
+L7A,Trincomalee Park,"60 Iguana Trail, Brampton ON L7A 0A9",8,8,9,9,8,8,9,N/A,8.4,"- Official Brampton park data lists Splash Pad and play area at/near Unassigned. This supports its role as an active recreation park.
+ - The project score of 8.4 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L7A,Cassie Campbell Community Park,"1050 Sandalwood Pkwy W, Brampton ON L7A 0K9",8,9,9,9,9,9,9,8,8.8,"- Online Brampton recreation context places this as a community-centre campus and sports-field recreation setting at/near 1050 Sandalwood Pkwy W, Brampton ON L7A 0K9. This supports its role as a community recreation park.
+ - The project score of 8.8 gives it a strong overall rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are litter control (8) and washroom access (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
+L6Z,Heart Lake Conservation Park,"10815 Heart Lake Rd, Brampton ON L6Z 0B3",9,8,8,8,8,9,8,8,8.3,"- Official Brampton park data identifies this site at/near 11900 Heart Lake Rd. This supports its role as a trail/nature-focused park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around litter control and playground/play-area condition.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
 L6Z,Loafer's Lake Park,"30 Loafers Lake Ln, Brampton ON L6Z 1X9",8,9,9,9,9,8,9,7,8.5,"- Features a beautifully paved lakeside running and fitness trail that integrates seamlessly into the regional Etobicoke Creek system.
  - Trash bins are thoroughly distributed around the central recreation center perimeter and lakeside loops to prevent litter.
  - Playground elements are modern and fully functional, though high local waterfowl populations cause seasonal lawn debris.
  - Public restrooms located inside the attached Loafer's Lake Recreation Centre are clean but subject to building operating hours."
-L6Z,Conservation Drive Park,"290 Conservation Dr, Brampton ON L6Z 3N3",8,8,9,9,7,8,9,N/A,8.3,#NAME?
-L6Z,Sandalwood Park,"130 Conestoga Dr, Brampton ON L6Z 4S3",8,9,8,9,8,8,9,N/A,8.4,#NAME?
+L6Z,Conservation Drive Park,"290 Conservation Dr, Brampton ON L6Z 3N3",8,8,9,9,7,8,9,N/A,8.3,"- Official Brampton park data lists Baseball Diamond, play area, and sports field at/near 0 Mayfield Rd. This supports its role as a trail/nature-focused park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are benches and seating (7) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Z,Sandalwood Park,"130 Conestoga Dr, Brampton ON L6Z 4S3",8,9,8,9,8,8,9,N/A,8.4,"- Official Brampton park data lists Tennis Court, Baseball Diamond, and Soccer Field at/near 0 Sutter Ave. This supports its role as an active recreation park.
+ - The project score of 8.4 gives it a solid overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and walking paths.
+ - The lowest observed factor(s) are benches and seating (8) and grass and landscaping (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6Z,Moorehead Park,"51 Moorehead Cres, Brampton ON L6Z 4G6",8,8,8,8,8,7,9,N/A,8.0,"- Washrooms: None.
  - Open 24 hours as a quiet suburban neighborhood corridor park nestled securely behind residential rows.
  - Playground features simple swing sets and durable climbing frames that are checked regularly for child safety loops.
  - High perimeter visibility from surrounding residential fences and backyards naturally deters graffiti and loitering behaviors."
-L6Z,Donnelly East Park,"801 Sandalwood Pkwy E, Brampton, ON L6Z 3C4",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6Z,Notre Dame Park,"45 Notre Dame Ave, Brampton ON L6Z 4P6",8,8,8,8,8,7,8,N/A,7.9,#NAME?
-L6Z,Esker Lake Trail / Donnelly Ponds,"Esker Lk Trl, Brampton, ON L6Z 3C4",9,8,9,9,7,N/A,9,N/A,8.5,#NAME?
-L6Z,Donnelly Park,"Donnelly Park, 29 Esker Dr, Brampton, ON L6Z 3C7",8,8,8,8,8,7,9,N/A,8.0,#NAME?
+L6Z,Donnelly East Park,"801 Sandalwood Pkwy E, Brampton, ON L6Z 3C4",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data identifies this site at/near 801 Sandalwood Pky E. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Z,Notre Dame Park,"45 Notre Dame Ave, Brampton ON L6Z 4P6",8,8,8,8,8,7,8,N/A,7.9,"- Official Brampton park data lists Baseball Diamond, play area, and sports field at/near 200 Richvale Dr S. This supports its role as an active recreation park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Z,Esker Lake Trail / Donnelly Ponds,"Esker Lk Trl, Brampton, ON L6Z 3C4",9,8,9,9,7,N/A,9,N/A,8.5,"- Public name and address context place this as a trail and pond corridor and naturalized walking route at/near Esker Lk Trl, Brampton, ON L6Z 3C4. This supports its role as a trail/nature-focused park.
+ - The project score of 8.5 gives it a strong overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and litter control.
+ - The lowest observed factor(s) are benches and seating (7) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Z,Donnelly Park,"Donnelly Park, 29 Esker Dr, Brampton, ON L6Z 3C7",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists play area and open/no-curb pathway edge at/near 0 Barr Cres. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6Y,Eldorado Park,"8520 Creditview Rd, Brampton, ON L6Y 0G4",7,7,8,8,7,7,8,7,7.4,"- Historic regional park framing the banks of the Credit River, popular for large family outdoor picnic groupings.
  - Barbecue pit areas undergo high weekend volume, which can heavily challenge trash collection container limits.
  - Features mature natural walking trails, an outdoor swimming pool facility, and open-concept children's playgrounds.
  - Riverside path segments consist of natural soil and clay matrices, growing slick and muddy immediately following downpours."
-L6Y,Sagarmatha Park,"152 Cherrytree Dr, Brampton ON L6Y 3P2",8,8,9,8,8,8,9,N/A,8.3,#NAME?
+L6Y,Sagarmatha Park,"152 Cherrytree Dr, Brampton ON L6Y 3P2",8,8,9,8,8,8,9,N/A,8.3,"- Official Brampton park data lists play area at/near 152 Cherrytree Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6Y,Fairgrounds Park,"75 McMurchy Ave S, Brampton, ON L6Y 1W4",8,8,8,8,7,7,9,7,7.8,"- Also documented locally as the Dave Dash Memorial Field; situated directly adjacent to the historic Brampton Memorial Arena.
  - Houses active illuminated athletic complexes including 2 dedicated softball fields, a hardball diamond, and uniform player dugouts.
  - Paved perimeter paths provide solid pedestrian shortcuts connecting central street lines, with standard city garbage bins nearby.
@@ -47,98 +95,260 @@ L6Y,Meadowvale Park,"48 Meadowvale Blvd, Brampton ON L6Y 3T8",8,8,8,8,8,7,9,N/A,
  - Highly visible subdivision residential green plot framing the southern blocks of the Fletcher\'s Creek South sector.
  - Features cleanly mowed open turf outfields ideal for informal neighborhood soccer practice, catch, or outdoor family fitness tracking.
  - Playground modules are modern and highly visible from surrounding street lanes and homes, maintaining a clean blueprint free of graffiti."
-L6Y,Cherrytree Park,"175 Cherrytree Dr, Brampton, ON L6Y 3M9",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6Y,Fletcher's Creek Park,"8351 McLaughlin Rd S, Brampton, ON L6Y 4H8",8,8,9,9,8,8,9,N/A,8.4,#NAME?
-L6Y,Woodview Park,"102 Corby Crescent, Brampton, ON L6Y 1H1",9,8,8,8,8,7,9,N/A,8.1,#NAME?
-L6Y,RC Charlton Park,"35 James Potter Rd, Brampton ON L6Y 5A2",8,8,8,8,8,8,8,N/A,8.0,#NAME?
-L6Y,Shri Bhagvad Gita Park,"65 Workgreen Park Way, Brampton, ON L6Y 6J6",9,9,10,9,9,9,9,N/A,9.1,#NAME?
-L6Y,Memorial Park,"69 Elliott St, Brampton, ON L6Y 1W2",8,8,8,8,7,7,8,N/A,7.7,#NAME?
-L6Y,Gage Park,"45 Main St S, Brampton, ON L6Y 1M9",8,8,9,10,10,8,9,7,8.6,#NAME?
-L6X,Teramoto Park,"9050 Chinguacousy Rd, Brampton ON L6X 0E6",8,8,8,8,8,7,8,7,7.8,#NAME?
-L6X,Andrew McCandless Park,"450 Elbern Markell Dr, Brampton ON L6X 5L3",7,8,9,9,8,9,9,7,8.3,#NAME?
+L6Y,Cherrytree Park,"175 Cherrytree Dr, Brampton, ON L6Y 3M9",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists Baseball Diamond and sports field at/near 175 Cherrytree Dr. This supports its role as an active recreation park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,Fletcher's Creek Park,"8351 McLaughlin Rd S, Brampton, ON L6Y 4H8",8,8,9,9,8,8,9,N/A,8.4,"- Official Brampton park data identifies this site at/near 161 Elgin Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.4 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,Woodview Park,"102 Corby Crescent, Brampton, ON L6Y 1H1",9,8,8,8,8,7,9,N/A,8.1,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 122 Corby Cres. This supports its role as a neighbourhood park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and litter control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,RC Charlton Park,"35 James Potter Rd, Brampton ON L6Y 5A2",8,8,8,8,8,8,8,N/A,8.0,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 37 James Potter Rd. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,Shri Bhagvad Gita Park,"65 Workgreen Park Way, Brampton, ON L6Y 6J6",9,9,10,9,9,9,9,N/A,9.1,"- Official Brampton park data lists Multi-Use Court and play area at/near 65 Workgreen Park Way, Brampton, ON L6Y 6J6. This supports its role as an active recreation park.
+ - The project score of 9.1 gives it an excellent overall rating, with strongest marks around grass and landscaping, benches and seating, and garbage-bin coverage.
+ - The lowest observed factor(s) are benches and seating (9) and garbage-bin coverage (9), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,Memorial Park,"69 Elliott St, Brampton, ON L6Y 1W2",8,8,8,8,7,7,8,N/A,7.7,"- Public name and address context place this as a downtown memorial/recreation setting at/near 69 Elliott St, Brampton, ON L6Y 1W2. This supports its role as a neighbourhood park.
+ - The project score of 7.7 gives it a watch-list rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6Y,Gage Park,"45 Main St S, Brampton, ON L6Y 1M9",8,8,9,10,10,8,9,7,8.6,"- Official Brampton park data lists Splash Pad and play area at/near 45 Main St S. This supports its role as an active recreation park.
+ - The project score of 8.6 gives it a strong overall rating, with strongest marks around benches and seating, walking paths, and graffiti and vandalism control.
+ - The lowest observed factor(s) are washroom access (7) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 7, making comfort-station availability one of the clearer improvement areas."
+L6X,Teramoto Park,"9050 Chinguacousy Rd, Brampton ON L6X 0E6",8,8,8,8,8,7,8,7,7.8,"- Official Brampton park data lists Cricket Pitch, Multi-Use Court, and Splash Pad at/near 0 Chinguacousy Rd. This supports its role as an active recreation park.
+ - The project score of 7.8 gives it a watch-list rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and washroom access (7), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 7, making comfort-station availability one of the clearer improvement areas."
+L6X,Andrew McCandless Park,"450 Elbern Markell Dr, Brampton ON L6X 5L3",7,8,9,9,8,9,9,7,8.3,"- Official Brampton park data lists Batting Cage, Cricket Pitch, and Multi-Use Court at/near 450 Elbern Markell Dr. This supports its role as an active recreation park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and playground/play-area condition.
+ - The lowest observed factor(s) are litter control (7) and washroom access (7), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 7, making comfort-station availability one of the clearer improvement areas."
 L6X,Pickard Park,"77 Albright Rd, Brampton ON L6X 5E6",8,8,8,8,8,7,9,N/A,8.0,"- Washrooms: None.
  - Enclosed residential green plot emphasizing functional swing sets and durable children's play modules.
  - Cut-through walking links run across local crescents to help neighborhood school commuters.
  - Litter levels remain low due to high neighborhood backyard visibility and active local property maintenance."
-L6X,Chris Gibson Park,"125 McLaughlin Rd N, Brampton, ON L6X 1Y9",8,9,9,9,8,9,9,8,8.6,#NAME?
+L6X,Chris Gibson Park,"125 McLaughlin Rd N, Brampton, ON L6X 1Y9",8,9,9,9,8,9,9,8,8.6,"- Official Brampton park data lists Leash Free Area, Splash Pad, and Baseball Diamond at/near 135 Mclaughlin Rd N. This supports its role as an active recreation park.
+ - The project score of 8.6 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
 L6X,Fred Kline Park,"9445 McLaughlin Rd N, Brampton, ON L6X 0B8",8,8,8,8,8,8,9,N/A,8.1,"- Washrooms: None.
  - Neighborhood corridor park open 24 hours providing reliable walking links near McLaughlin Road.
  - Play modules are clean, well-lit from nearby roadways, and checked often for structural integrity.
  - Clear sightlines from surrounding property lines naturally keep graffiti and loitering risks very low."
-L6X,Luongo Park,"Royal West Dr s/of Adamsville Rd N, Brampton, ON L6X 2M2",9,8,9,8,8,7,9,N/A,8.3,#NAME?
+L6X,Luongo Park,"Royal West Dr s/of Adamsville Rd N, Brampton, ON L6X 2M2",9,8,9,8,8,7,9,N/A,8.3,"- Official Brampton park data lists play area at/near 15 Adamsville Rd. This supports its role as a neighbourhood park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and litter control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6X,Major William Sharpe Park,"Brampton, ON L6X 3H9",8,8,9,8,8,8,9,N/A,8.3,"- Washrooms: None.
 - A beautiful neighborhood hub situated adjacent to Our Lady of Peace school, keeping youth traffic high during weekdays.
 - Features a classic park gazebo structure alongside clean baseball diamonds and spacious sports fields.
 - Dense mature trees provide excellent shade canopies over the park benches and children's playground loops."
-L6X,Gatesgill Park,"12 Park Estates Crt, Brampton ON L6X 3S4",8,8,8,8,7,7,9,N/A,7.9,#NAME?
+L6X,Gatesgill Park,"12 Park Estates Crt, Brampton ON L6X 3S4",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists play area at/near 0 Murray St. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6W,Centennial Park,"45 Centre St S, Brampton ON L6W 2X7",8,9,8,9,8,8,9,N/A,8.4,"- Washrooms: None.
  - Acclaimed active sports hub featuring 3 dedicated tennis courts, structured pickleball layouts, and an open baseball diamond outcropping.
  - Blends seamlessly into the central Etobicoke Creek multi-use paved trail network, driving steady foot traffic from walking neighborhood residents.
  - Litter containment is highly efficient with large-capacity rolling barrels anchored tightly near sports player benches and transit exits."
-L6W,Kiwanis Memorial Park,"400 Main St S, Brampton ON L6W 2E5",9,9,9,9,9,N/A,10,N/A,9.2,#NAME?
-L6W,Charles F. Watson and Family Gardens,"398 Main St S, Brampton, ON L6W 1G6",9,9,10,9,9,N/A,10,N/A,9.3,#NAME?
-L6W,Peel Village Park,"47 Watson Crescent, Brampton ON L6W 1E5",8,8,9,8,8,8,9,N/A,8.3,#NAME?
-L6W,Steeles Park,"80 Steeles Ave E, Brampton ON L6W 3T7",7,8,8,8,7,N/A,9,N/A,7.8,#NAME?
-L6W,Hartford Park,"29A Hartford Trail, Brampton ON L6W 3W8",8,8,8,8,8,8,9,N/A,8.1,#NAME?
+L6W,Kiwanis Memorial Park,"400 Main St S, Brampton ON L6W 2E5",9,9,9,9,9,N/A,10,N/A,9.2,"- Official Brampton park data identifies this site at/near 472 Main St S. This supports its role as a neighbourhood park.
+ - The project score of 9.2 gives it an excellent overall rating, with strongest marks around graffiti and vandalism control, benches and seating, and garbage-bin coverage.
+ - The lowest observed factor(s) are benches and seating (9) and garbage-bin coverage (9), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6W,Charles F. Watson and Family Gardens,"398 Main St S, Brampton, ON L6W 1G6",9,9,10,9,9,N/A,10,N/A,9.3,"- Official Brampton park data identifies this site at/near 398 Main St S. This supports its role as a neighbourhood park.
+ - The project score of 9.3 gives it an excellent overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and benches and seating.
+ - The lowest observed factor(s) are benches and seating (9) and garbage-bin coverage (9), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6W,Peel Village Park,"47 Watson Crescent, Brampton ON L6W 1E5",8,8,9,8,8,8,9,N/A,8.3,"- Official Brampton park data lists Splash Pad, Tennis Court, and play area at/near 47 Watson Cres. This supports its role as an active recreation park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6W,Steeles Park,"80 Steeles Ave E, Brampton ON L6W 3T7",7,8,8,8,7,N/A,9,N/A,7.8,"- Official Brampton park data identifies this site at/near 80 Steeles Ave E. This supports its role as a neighbourhood park.
+ - The project score of 7.8 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and litter control (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6W,Hartford Park,"29A Hartford Trail, Brampton ON L6W 3W8",8,8,8,8,8,8,9,N/A,8.1,"- Public name and address context place this as a local neighbourhood green space at/near 29A Hartford Trail, Brampton ON L6W 3W8. This supports its role as a neighbourhood park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6W,Peel Village Golf Trail Park,"2A Steeles Ave E, Brampton ON L6W 3T7",9,8,9,9,9,N/A,10,N/A,9.0,"- Washrooms: None.
  - A highly scenic linear pedestrian green space wrapping the outer public perimeter of the historic Peel Village Golf Course.
  - Features premium asphalted pathways and level fitness tracks that serve as an ideal environment for stroller access and morning senior steps.
  - Zero children\'s play structures are built to maximize open nature walking transit, keeping overall property vandalism at an absolute zero metric."
-L6W,Mary Street Park,"200 Mary St, Brampton ON L6W 1A3",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6V,Century Gardens Recreation Centre Park,"340 Vodden St E, Brampton, ON L6V 2N2",8,9,9,9,8,8,9,8,8.5,#NAME?
+L6W,Mary Street Park,"200 Mary St, Brampton ON L6W 1A3",8,8,8,8,7,7,9,N/A,7.9,"- Public name and address context place this as a downtown neighbourhood green space at/near 200 Mary St, Brampton ON L6W 1A3. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6V,Century Gardens Recreation Centre Park,"340 Vodden St E, Brampton, ON L6V 2N2",8,9,9,9,8,8,9,8,8.5,"- Online Brampton recreation context places this as a recreation-centre campus and indoor recreation support nearby at/near 340 Vodden St E, Brampton, ON L6V 2N2. This supports its role as a community recreation park.
+ - The project score of 8.5 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
 L6V,Duggan Park,"75 Vodden St E, Brampton, ON L6V 4H7",8,8,9,9,8,7,9,N/A,8.3,"- Washrooms: None.
  - A sprawling 31-acre urban nature escape featuring a highly praised, fully fenced off-leash dog park.
  - Flat, smoothly paved asphalt pathways snake beautifully along the linear alignment of the regional Etobicoke Creek Trail.
  - Garbage receptacles are consistently well-spaced at the main parking entrance gate and trail transitions to shield wildlife."
-L6V,Sheffield Park West,"Etobicoke Creek Trail, Brampton, ON L6V 4K4",8,8,8,9,8,7,9,N/A,8.1,#NAME?
+L6V,Sheffield Park West,"Etobicoke Creek Trail, Brampton, ON L6V 4K4",8,8,8,9,8,7,9,N/A,8.1,"- Official Brampton park data identifies this site at/near 50 Hinchley Wood Grove. This supports its role as a neighbourhood park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and walking paths.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6V,Neville-Lake Park,"80 Weybridge Trail, Brampton, ON L6V 4N2",9,8,9,9,9,8,10,N/A,8.9,"- Washrooms: None.
  - Formerly known as Weybridge Park; beautifully renamed and dedicated to honor the memory of the Neville-Lake family.
  - Features two clean junior soccer outfields, lit structural walking loops, pristine memorial stonework plantings, and a plaque.
  - Highly valued by the surrounding residential neighborhood community, ensuring property vandalism metrics remain at absolute zero."
-L6V,Madoc Park,"49 Madoc Dr, Brampton ON L6V 2A1",7,8,8,8,7,8,8,N/A,7.7,#NAME?
-L6V,Seaborn Park,"39 Herkley Dr, Brampton ON L6V 2E7",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6V,Bruce Beer Park,"Brampton, ON L6V 2W7",8,8,9,8,8,7,9,N/A,8.1,#NAME?
+L6V,Madoc Park,"49 Madoc Dr, Brampton ON L6V 2A1",7,8,8,8,7,8,8,N/A,7.7,"- Official Brampton park data lists Baseball Diamond and sports field at/near 92 Hansen Rd N. This supports its role as an active recreation park.
+ - The project score of 7.7 gives it a watch-list rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (7) and litter control (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6V,Seaborn Park,"39 Herkley Dr, Brampton ON L6V 2E7",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists Soccer Field, play area, and sports field at/near 34 Barkwood Crt. This supports its role as an active recreation park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6V,Bruce Beer Park,"Brampton, ON L6V 2W7",8,8,9,8,8,7,9,N/A,8.1,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 37 Bruce Beer Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6V,Major Oaks Park,"976 Williams Pkwy, Brampton, ON L6V 4S1",8,9,9,9,8,9,9,N/A,8.7,"- Washrooms: None.
 - A large, highly active regional park known for its premier outdoor basketball courts and multiple soccer fields.
 - Features beautifully maintained asphalt walking loops and a highly rated, modern children's playground structure.
 - Garbage bin distribution is excellent, successfully preventing any major litter overflows during busy weekend match days."
-L6V,Valleybrook Park,"361 Centre St N, Brampton ON L6V 4N4",8,8,9,8,8,8,9,N/A,8.3,#NAME?
-L6V,Lacrosse Park,"Brampton, ON L6V 0A5",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6T,Norton Place Park,"170 Clark Blvd, Brampton, ON L6T 4A8",8,8,9,9,9,9,9,7,8.5,#NAME?
-L6T,Earnscliffe Park,"44 Eastbourne Dr, Brampton, ON L6T 3M3",8,9,9,9,8,9,9,8,8.6,#NAME?
-L6T,Victoria Park,"20 Victoria Cres, Brampton ON L6T 1E4",8,8,9,8,7,6,9,5,7.5,#NAME?
-L6T,Eastbourne Park,"764 Balmoral Dr, Brampton, ON L6T 1X8",8,8,8,8,8,8,8,N/A,8.0,#NAME?
-L6T,Carleton Park,"0 Clark Blvd, Brampton, ON L6T 4S2",8,8,8,7,7,6,8,N/A,7.4,#NAME?
-L6T,Clark Park,"43P Cavendish Crescent, Brampton, ON L6T 1Z3",8,8,8,7,7,6,9,N/A,7.6,#NAME?
-L6T,Ernest Majury Park,"225 Balmoral Dr, Brampton, ON L6T 1V4",8,8,9,8,8,7,9,N/A,8.1,#NAME?
-L6T,Allan Kerbel Park,"60 Brickyard Way, Brampton, ON L6V 4L3",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6T,Aloma park playground,"53 Aloma Crescent, Brampton, ON L6T 2N8",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6T,Dearbourne Park,"Brampton, ON L6T 2Y8",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6S,Professor's Lake Park,"1660 North Park Dr, Brampton ON L6S 4B4",9,9,9,10,9,9,9,8,9.0,#NAME?
+L6V,Valleybrook Park,"361 Centre St N, Brampton ON L6V 4N4",8,8,9,8,8,8,9,N/A,8.3,"- Official Brampton park data lists Tennis Court, Soccer Field, and play area at/near 361 Centre St N. This supports its role as a trail/nature-focused park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6V,Lacrosse Park,"Brampton, ON L6V 0A5",8,8,8,8,7,7,9,N/A,7.9,"- Public name and address context place this as a central neighbourhood sports park at/near Brampton, ON L6V 0A5. This supports its role as an active recreation park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Norton Place Park,"170 Clark Blvd, Brampton, ON L6T 4A8",8,8,9,9,9,9,9,7,8.5,"- Official Brampton park data lists Soccer Field, play area, and sports field at/near 180 Clark Blvd. This supports its role as an active recreation park.
+ - The project score of 8.5 gives it a strong overall rating, with strongest marks around benches and seating, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are washroom access (7) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 7, making comfort-station availability one of the clearer improvement areas."
+L6T,Earnscliffe Park,"44 Eastbourne Dr, Brampton, ON L6T 3M3",8,9,9,9,8,9,9,8,8.6,"- Official Brampton park data lists Cricket Pitch, Tennis Court, and Baseball Diamond at/near 44 Eastbourne Dr. This supports its role as an active recreation park.
+ - The project score of 8.6 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
+L6T,Victoria Park,"20 Victoria Cres, Brampton ON L6T 1E4",8,8,9,8,7,6,9,5,7.5,"- Official Brampton park data lists Soccer Field and sports field at/near 16 Victoria Cres. This supports its role as an active recreation park.
+ - The project score of 7.5 gives it a watch-list rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are washroom access (5) and playground/play-area condition (6), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 5, making comfort-station availability one of the clearer improvement areas."
+L6T,Eastbourne Park,"764 Balmoral Dr, Brampton, ON L6T 1X8",8,8,8,8,8,8,8,N/A,8.0,"- Official Brampton park data lists play area at/near 764 Balmoral Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Carleton Park,"0 Clark Blvd, Brampton, ON L6T 4S2",8,8,8,7,7,6,8,N/A,7.4,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 74p Floribunda Cres. This supports its role as a neighbourhood park.
+ - The project score of 7.4 gives it a watch-list rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (6) and benches and seating (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Clark Park,"43P Cavendish Crescent, Brampton, ON L6T 1Z3",8,8,8,7,7,6,9,N/A,7.6,"- Official Brampton park data lists Tennis Court, play area, and accessible/curbed pathway edge at/near 43p Cavendish Cres. This supports its role as an active recreation park.
+ - The project score of 7.6 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (6) and benches and seating (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Ernest Majury Park,"225 Balmoral Dr, Brampton, ON L6T 1V4",8,8,9,8,8,7,9,N/A,8.1,"- Official Brampton park data lists play area at/near 8201 Dixie Rd. This supports its role as a neighbourhood park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Allan Kerbel Park,"60 Brickyard Way, Brampton, ON L6V 4L3",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists Multi-Use Court, Tennis Court, and play area at/near 60 Brickyard Way. This supports its role as an active recreation park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Aloma park playground,"53 Aloma Crescent, Brampton, ON L6T 2N8",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists play area at/near 53 Aloma Cres. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6T,Dearbourne Park,"Brampton, ON L6T 2Y8",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists Multi-Use Court, Soccer Field, and play area at/near 29 Drum Oak Cres. This supports its role as an active recreation park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Professor's Lake Park,"1660 North Park Dr, Brampton ON L6S 4B4",9,9,9,10,9,9,9,8,9.0,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 0 Porteous Cir. This supports its role as a trail/nature-focused park.
+ - The project score of 9.0 gives it an excellent overall rating, with strongest marks around walking paths, benches and seating, and garbage-bin coverage.
+ - The lowest observed factor(s) are washroom access (8) and benches and seating (9), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
 L6S,Donald M. Gordon Chinguacousy Park,"9050 Bramalea Rd, Brampton, ON L6S 6G7",9,10,10,10,10,10,9,8,9.5,"- Flagship 100-acre city centerpiece park hosting a petting zoo, tropical greenhouse, mini-train, splash pad, and Terry Fox Stadium.
  - Paved multi-use fitness trails are in immaculate condition, cleared daily, and deeply integrated into central Bramalea corridors.
  - High-capacity waste bin networks completely eliminate litter spikes, though public restroom pavilion lines peak heavily during event weekends."
-L6S,Greenbriar Park South,"1100 Central Park Dr, Brampton ON L6S 2C9",8,8,9,9,8,8,9,7,8.3,#NAME?
-L6S,Terry Miller Recreation Centre Park,"1295 Williams Pkwy, Brampton, ON L6S 3J8",8,9,9,9,8,8,9,8,8.5,#NAME?
-L6S,Knightsbridge Park,"Central Park Dr, Brampton, ON L6T 3X3",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6S,Hilldale Park,"Brampton, ON L6S 2A7",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6S,Goldcrest Park,"Gleneaden Ct, Brampton, ON L6S 2J7",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6S,Jordan Park,"4 Don Doan Trail, Brampton, ON L6S 3G8",8,7,8,7,7,7,9,N/A,7.6,#NAME?
-L6S,Jefferson Park,"Brampton, ON L6S 2G5",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6S,Greenmount Park,"Greendust Ct, Brampton ON L6S 5J8",8,8,8,8,7,7,9,N/A,7.9,#NAME?
-L6R,Upwood Park,"Upwood Park, 22 Upwood Pl, Brampton, ON L6R 1T3",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6R,Chinguacousy Wellness Linear Park,"995 Peter Robertson Blvd, Brampton ON L6R 2E9",9,8,9,10,9,N/A,10,N/A,9.2,#NAME?
-L6R,Great Lakes Park," 255 Great Lakes Dr, Brampton, ON L6R 2W9",9,9,9,9,9,9,9,N/A,9.0,#NAME?
-L6R,Blue Oak Park,"11 Sugarpine Ct, Brampton, ON L6R 1B5",8,8,9,8,8,7,9,N/A,8.1,#NAME?
-L6R,Black Forest Park North Park,"Black Forest Dr, Brampton, ON L6R 2E6",9,8,9,9,8,N/A,10,N/A,8.8,#NAME?
-L6R,Red Top Valley Park,"Sunny Meadow Blvd, Brampton, ON L6R 0P7",8,8,9,9,8,8,9,N/A,8.4,#NAME?
+L6S,Greenbriar Park South,"1100 Central Park Dr, Brampton ON L6S 2C9",8,8,9,9,8,8,9,7,8.3,"- Official Brampton park data lists Tennis Court, Baseball Diamond, and Soccer Field at/near 1100 Central Park Dr. This supports its role as an active recreation park.
+ - The project score of 8.3 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are washroom access (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 7, making comfort-station availability one of the clearer improvement areas."
+L6S,Terry Miller Recreation Centre Park,"1295 Williams Pkwy, Brampton, ON L6S 3J8",8,9,9,9,8,8,9,8,8.5,"- Official Brampton park data lists Cricket Pitch and sports field at/near 1295 Williams Pky. This supports its role as a community recreation park.
+ - The project score of 8.5 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
+L6S,Knightsbridge Park,"Central Park Dr, Brampton, ON L6T 3X3",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data identifies this site at/near 151 Central Park Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Hilldale Park,"Brampton, ON L6S 2A7",8,8,8,8,7,7,9,N/A,7.9,"- Public name and address context place this as a neighbourhood park area at/near Brampton, ON L6S 2A7. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Goldcrest Park,"Gleneaden Ct, Brampton, ON L6S 2J7",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists Baseball Diamond, play area, and sports field at/near 875 Central Park Dr. This supports its role as an active recreation park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Jordan Park,"4 Don Doan Trail, Brampton, ON L6S 3G8",8,7,8,7,7,7,9,N/A,7.6,"- Official Brampton park data lists play area at/near 49 Jordan Blvd. This supports its role as a neighbourhood park.
+ - The project score of 7.6 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and garbage-bin coverage (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Jefferson Park,"Brampton, ON L6S 2G5",8,8,8,8,7,7,9,N/A,7.9,"- Official Brampton park data lists Baseball Diamond, Soccer Field, and play area at/near 1015 North Park Dr. This supports its role as an active recreation park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6S,Greenmount Park,"Greendust Ct, Brampton ON L6S 5J8",8,8,8,8,7,7,9,N/A,7.9,"- Public name and address context place this as a neighbourhood park area at/near Greendust Ct, Brampton ON L6S 5J8. This supports its role as a neighbourhood park.
+ - The project score of 7.9 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (7) and playground/play-area condition (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Upwood Park,"Upwood Park, 22 Upwood Pl, Brampton, ON L6R 1T3",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists Multi-Use Court and play area at/near 22 Upwood Pl. This supports its role as an active recreation park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Chinguacousy Wellness Linear Park,"995 Peter Robertson Blvd, Brampton ON L6R 2E9",9,8,9,10,9,N/A,10,N/A,9.2,"- Online Brampton recreation context places this as a wellness-centre corridor and linear walking connection at/near 995 Peter Robertson Blvd, Brampton ON L6R 2E9. This supports its role as a community recreation park.
+ - The project score of 9.2 gives it an excellent overall rating, with strongest marks around graffiti and vandalism control, walking paths, and benches and seating.
+ - The lowest observed factor(s) are garbage-bin coverage (8) and benches and seating (9), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Great Lakes Park," 255 Great Lakes Dr, Brampton, ON L6R 2W9",9,9,9,9,9,9,9,N/A,9.0,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 0 Peter Robertson Blvd. This supports its role as a trail/nature-focused park.
+ - The project score of 9.0 gives it an excellent overall rating, with strongest marks around benches and seating, garbage-bin coverage, and graffiti and vandalism control.
+ - The lowest observed factor(s) are benches and seating (9) and garbage-bin coverage (9), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Blue Oak Park,"11 Sugarpine Ct, Brampton, ON L6R 1B5",8,8,9,8,8,7,9,N/A,8.1,"- Official Brampton park data lists Cricket Pitch, Baseball Diamond, and play area at/near 38p Blue Oak Ave. This supports its role as an active recreation park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Black Forest Park North Park,"Black Forest Dr, Brampton, ON L6R 2E6",9,8,9,9,8,N/A,10,N/A,8.8,"- Official Brampton park data identifies this site at/near 67 Black Forest Dr. This supports its role as a neighbourhood park.
+ - The project score of 8.8 gives it a strong overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and litter control.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Red Top Valley Park,"Sunny Meadow Blvd, Brampton, ON L6R 0P7",8,8,9,9,8,8,9,N/A,8.4,"- Official Brampton park data identifies this site at/near Unassigned. This supports its role as a trail/nature-focused park.
+ - The project score of 8.4 gives it a solid overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6R,Sesquicentennial Park,"11475 Bramalea Rd, Brampton, ON L6R 0B8",8,8,9,8,8,7,8,8,8.0,"- A major regional sports park hub featuring 8 baseball diamonds, 3 soccer fields, a playground, and public comfort stations.
  - Sports fields are heavily utilized on weekends, putting a structural strain on trash bins and washrooms during peak tournament windows.
  - Main walking pathways are wide and paved, though natural perimeter brush can occasionally collect minor wrapper litter."
-L6R,Morris Kerbel Park,"292 Conestoga Dr, Brampton, ON L6Z 3M1",7,7,8,8,7,7,7,N/A,7.3,#NAME?
-L6R,Batsman Community Park,"389 Father Tobin Rd, Brampton, ON L6R 0R4",7,7,8,8,8,7,8,N/A,7.6,#NAME?
-L6P,Gore Meadows Community Park,"10150 The Gore Rd, Brampton ON L6P 0A6",9,9,10,9,9,10,9,8,9.1,#NAME?
-L6P,Riverstone Community Centre Park,"195 Don Minaker Dr, Brampton, ON L6P 2V7",8,9,9,9,8,8,9,8,8.5,#NAME?
+L6R,Morris Kerbel Park,"292 Conestoga Dr, Brampton, ON L6Z 3M1",7,7,8,8,7,7,7,N/A,7.3,"- Official Brampton park data lists Multi-Use Court, Skate Park, and Tennis Court at/near 292 Conestoga Dr. This supports its role as an active recreation park.
+ - The project score of 7.3 gives it a watch-list rating, with strongest marks around grass and landscaping, walking paths, and benches and seating.
+ - The lowest observed factor(s) are benches and seating (7) and garbage-bin coverage (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Batsman Community Park,"389 Father Tobin Rd, Brampton, ON L6R 0R4",7,7,8,8,8,7,8,N/A,7.6,"- Official Brampton park data lists Cricket Pitch, Multi-Use Court, and Splash Pad at/near 467 Fernforest Dr. This supports its role as a community recreation park.
+ - The project score of 7.6 gives it a watch-list rating, with strongest marks around benches and seating, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are garbage-bin coverage (7) and litter control (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6P,Gore Meadows Community Park,"10150 The Gore Rd, Brampton ON L6P 0A6",9,9,10,9,9,10,9,8,9.1,"- Official Brampton park data lists Multi-Use Court, Skate Park, and Splash Pad at/near 10100 The Gore Rd. This supports its role as a community recreation park.
+ - The project score of 9.1 gives it an excellent overall rating, with strongest marks around grass and landscaping, playground/play-area condition, and benches and seating.
+ - The lowest observed factor(s) are washroom access (8) and benches and seating (9), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
+L6P,Riverstone Community Centre Park,"195 Don Minaker Dr, Brampton, ON L6P 2V7",8,9,9,9,8,8,9,8,8.5,"- Online Brampton recreation context places this as a community-centre campus and pool and recreation programming nearby at/near 195 Don Minaker Dr, Brampton, ON L6P 2V7. This supports its role as a community recreation park.
+ - The project score of 8.5 gives it a strong overall rating, with strongest marks around garbage-bin coverage, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are benches and seating (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washroom access scored 8, adequate but still worth monitoring during peak park-use periods."
 L6P,Bottomwood Park,"50 Triple Crown Dr, Brampton, ON L6S 0A6",8,8,8,8,7,7,9,N/A,7.9,"- Washrooms: None.
  - Located in a newer, premium subdivision pocket within the active Vales of Castlemore master community plan.
  - Playground elements feature a concrete curb finish, modern children\'s slides, swings, and safe ground cushion mulch overlays.
@@ -151,16 +361,34 @@ L6P,Midsummer Parkette,"16 Midsummer Dr, Brampton ON L6P 3E3",8,8,9,8,8,7,9,N/A,
  - Tucked seamlessly into a modern, quiet suburban residential development in Northeast Brampton (Castlemore sector).
  - Features a highly pristine, compact open lawn space perfect for local toddlers, brief outdoor family rest stops, and neighborhood pet walkers.
  - Playground elements focus on younger child modules with modern high-safety structures that remain highly visible from surrounding street lamps and windows, keeping graffiti at zero."
-L6P,Chant Valley Park,"Brampton, ON L6P 1G4",8,8,8,8,8,7,9,N/A,8.0,#NAME?
-L6P,Don Beatty Valley,"225 Gardenbrooke Trail, Brampton, ON L6P 3C9",8,8,9,9,8,N/A,10,N/A,8.7,#NAME?
-L6P,Kidd Valley Park,"4700 Ebenezer Rd, Brampton, ON L6P 2W6",8,8,9,8,8,7,9,N/A,8.1,#NAME?
-L6P,Cobblehill Park,"Cobblehill Crescent, Brampton, ON L6P 2M5",8,8,8,8,8,7,9,N/A,8.0,#NAME?
+L6P,Chant Valley Park,"Brampton, ON L6P 1G4",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data identifies this site at/near 27p Braydon Blvd. This supports its role as a trail/nature-focused park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6P,Don Beatty Valley,"225 Gardenbrooke Trail, Brampton, ON L6P 3C9",8,8,9,9,8,N/A,10,N/A,8.7,"- Official Brampton park data identifies this site at/near 225 Gardenbrooke Trail. This supports its role as a trail/nature-focused park.
+ - The project score of 8.7 gives it a strong overall rating, with strongest marks around graffiti and vandalism control, grass and landscaping, and walking paths.
+ - The lowest observed factor(s) are benches and seating (8) and garbage-bin coverage (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6P,Kidd Valley Park,"4700 Ebenezer Rd, Brampton, ON L6P 2W6",8,8,9,8,8,7,9,N/A,8.1,"- Official Brampton park data identifies this site at/near 4700 Ebenezer Rd. This supports its role as a trail/nature-focused park.
+ - The project score of 8.1 gives it a solid overall rating, with strongest marks around graffiti and vandalism control and grass and landscaping.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6P,Cobblehill Park,"Cobblehill Crescent, Brampton, ON L6P 2M5",8,8,8,8,8,7,9,N/A,8.0,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 124 Calderstone Rd. This supports its role as a neighbourhood park.
+ - The project score of 8.0 gives it a solid overall rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (7) and benches and seating (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6X,Beatty-Fleming Park,"72 McLaughlin Rd N, Brampton, ON L6X 1Z1",8,8,9,8,8,8,9,N/A,8.3,"- Washrooms: None.
 - Located right next to Beatty-Fleming Public School, featuring wide-open fields and a dedicated neighborhood baseball diamond.
 - Recently updated with a commemorative plaque, tree, and decorative seating honoring trailblazing community pillars Estelle and Austin Blackburn.
 - Seamlessly integrates into the scenic Fletcher's Creek property wilderness trails for quiet nature strolls."
-L6V,Lakelands Village Park,"74 Southlake Blvd, Brampton, ON L6V 4N9",8,8,9,9,9,8,9,N/A,8.6,#NAME?
-L6R,Harry A. Shields Parkette,"57 Riverbank Rd, Brampton, ON L6R 2H2",8,8,8,7,7,6,9,N/A,7.6,#NAME?
+L6V,Lakelands Village Park,"74 Southlake Blvd, Brampton, ON L6V 4N9",8,8,9,9,9,8,9,N/A,8.6,"- Official Brampton park data lists play area and accessible/curbed pathway edge at/near 72 Southlake Blvd. This supports its role as a trail/nature-focused park.
+ - The project score of 8.6 gives it a strong overall rating, with strongest marks around benches and seating, graffiti and vandalism control, and grass and landscaping.
+ - The lowest observed factor(s) are garbage-bin coverage (8) and litter control (8), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
+L6R,Harry A. Shields Parkette,"57 Riverbank Rd, Brampton, ON L6R 2H2",8,8,8,7,7,6,9,N/A,7.6,"- Official Brampton park data lists play area at/near 57 Riverbank Rd. This supports its role as a small neighbourhood parkette.
+ - The project score of 7.6 gives it a watch-list rating, with strongest marks around graffiti and vandalism control.
+ - The lowest observed factor(s) are playground/play-area condition (6) and benches and seating (7), so these should guide follow-up checks and maintenance priority.
+ - Washrooms were not confirmed in the project data, so service access remains the main limitation to note."
 L6R,Carabram Park,"79 Eagleridge Dr, Brampton, ON L6R 1E6",8,9,9,9,8,9,9,N/A,8.7,"- Washrooms: None.
 - A vibrant community hub named in honor of Brampton's multicultural festival, featuring an excellent outdoor basketball court.
 - Boasts broad, flawlessly paved perimeter pathways that loop around well-manicured soccer and sports outfields.
