@@ -56,6 +56,9 @@
       align-items: center;
       gap: 10px;
       min-width: 220px;
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
     }
 
     .brand-icon {
@@ -904,12 +907,12 @@
       display: grid;
       grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr);
       gap: 18px;
+      margin-top: 18px;
       align-items: stretch;
     }
 
     .dashboard-grid + .dashboard-grid,
-    .dashboard-grid + .table-wrap,
-    .school-table-block {
+    .dashboard-grid + .table-wrap {
       margin-top: 18px;
     }
 
@@ -932,6 +935,15 @@
       margin-top: 5px;
     }
 
+    .school-detail-card {
+      position: sticky;
+      top: 92px;
+      align-self: start;
+      max-height: calc(100vh - 112px);
+      overflow: auto;
+      z-index: 2;
+    }
+
     .score-list,
     .factor-list,
     .timeline-mini {
@@ -942,13 +954,24 @@
 
     .score-card {
       display: grid;
+      width: 100%;
       grid-template-columns: minmax(0, 1fr) 62px;
       gap: 12px;
       align-items: center;
       padding: 12px;
+      color: inherit;
+      text-align: left;
       background: #f8fbfa;
       border: 1px solid var(--line);
       border-radius: var(--radius);
+      transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+    }
+
+    .score-card:hover,
+    .score-card.active {
+      border-color: rgba(0,127,140,.42);
+      box-shadow: 0 12px 26px rgba(6,39,84,.08);
+      transform: translateY(-1px);
     }
 
     .score-card strong,
@@ -996,42 +1019,28 @@
       border-radius: inherit;
     }
 
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .school-detail-metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .school-factor-detail {
+      display: grid;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
     .factor-row {
       padding: 12px;
       background: #fff;
       border: 1px solid var(--line);
       border-radius: var(--radius);
-    }
-
-    .signal-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 18px;
-    }
-
-    .signal {
-      min-height: 122px;
-      padding: 16px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--navy), var(--teal));
-      border-radius: var(--radius);
-      box-shadow: 0 16px 36px rgba(6,39,84,.16);
-    }
-
-    .signal strong {
-      display: block;
-      font-size: 34px;
-      line-height: 1;
-    }
-
-    .signal span {
-      display: block;
-      margin-top: 8px;
-      color: rgba(255,255,255,.82);
-      font-size: 12px;
-      line-height: 1.45;
-      font-weight: 650;
     }
 
     .timeline-mini article {
@@ -1056,58 +1065,6 @@
       text-transform: uppercase;
     }
 
-    .visual-split {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin-top: 16px;
-    }
-
-    .donut-block {
-      padding: 8px 0;
-    }
-
-    .donut {
-      width: min(168px, 100%);
-      aspect-ratio: 1;
-      margin: 0 auto 14px;
-      display: grid;
-      place-items: center;
-      background: conic-gradient(var(--green) 0 var(--slice-a), var(--teal) var(--slice-a) var(--slice-b), var(--amber) var(--slice-b) 100%);
-      border-radius: 50%;
-      box-shadow: inset 0 0 0 20px #fff, 0 14px 28px rgba(6,39,84,.1);
-    }
-
-    .donut strong {
-      color: var(--navy);
-      font-size: 24px;
-      line-height: 1;
-    }
-
-    .legend-list {
-      display: grid;
-      gap: 7px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .legend-list li {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--muted);
-      font-size: 12px;
-      line-height: 1.35;
-    }
-
-    .legend-dot {
-      width: 10px;
-      height: 10px;
-      flex: 0 0 auto;
-      background: var(--dot);
-      border-radius: 50%;
-    }
 
     .thoughts {
       display: grid;
@@ -1496,9 +1453,12 @@
       .panel { min-height: 560px; }
       .panel { height: 560px; }
       .map-shell { height: 620px; min-height: 620px; }
-      .signal-grid,
       .grid-4,
       .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .school-detail-card {
+        position: static;
+        max-height: none;
+      }
     }
 
     @media (max-width: 720px) {
@@ -1512,8 +1472,6 @@
       .hero { min-height: auto; }
       .stat-grid,
       .metric-strip,
-      .signal-grid,
-      .visual-split,
       .grid-4,
       .project-cards,
       .snapshot-strip {
@@ -1537,10 +1495,10 @@
 <body>
   <div class="shell">
     <header class="topbar">
-      <div class="brand" aria-label="CiviqPulse">
+      <a class="brand" href="#overview" data-nav="overview" aria-label="CiviqPulse overview">
         <img class="brand-icon" src="CiviqPulse_logo_icon.png" alt="CiviqPulse logo icon">
         <img class="brand-wordmark" src="CiviqPulse_text_tagline.png" alt="CiviqPulse - Turning data into community impact.">
-      </div>
+      </a>
       <nav class="nav" aria-label="Primary navigation">
         <a class="active" href="#overview" data-nav="overview">Overview</a>
         <a href="#rankings" data-nav="rankings">Rankings</a>
@@ -1585,7 +1543,7 @@
             <span class="project-badge">Completed project</span>
             <h3>L7A Schools Safe Route Assessment</h3>
             <p>Assessing sidewalks, crossings, traffic exposure, drop-off congestion, lighting, busing access, collision history, and winter clearance.</p>
-            <div class="project-meta"><span class="project-badge">Oct 2025-Feb 2026</span><span class="project-badge">Completed</span><span class="project-badge" id="cardSchoolCount">8 schools</span></div>
+            <div class="project-meta"><span class="project-badge">Oct 2025-Feb 2026</span><span class="project-badge">Completed</span><span class="project-badge" id="cardSchoolCount">18 schools</span></div>
           </button>
           <button class="project-card active" data-project="parks">
             <span class="project-badge">Current project</span>
@@ -1646,20 +1604,14 @@
           <div>
             <div class="kicker">Completed dashboard</div>
             <h2>L7A Schools Safe Route Assessment</h2>
-            <p>This completed assessment rates 8 L7A schools across 9 safe-route factors on a 1-5 scale, where 5 means easier and safer for students.</p>
+            <p>This completed assessment rates 18 L7A schools across 9 safe-route factors on a 1-5 scale, where 5 means easier and safer for students and families.</p>
           </div>
         </div>
         <div class="snapshot-strip">
-          <div class="snapshot-cell"><div><strong id="schoolStatCount">8</strong><span>Schools reviewed</span></div></div>
+          <div class="snapshot-cell"><div><strong id="schoolStatCount">18</strong><span>Schools reviewed</span></div></div>
           <div class="snapshot-cell"><div><strong>9</strong><span>Route factors</span></div></div>
           <div class="snapshot-cell"><div><strong id="schoolStatAverage">3.49</strong><span>Avg. route index</span></div></div>
           <div class="snapshot-cell"><div><strong>Oct-Feb</strong><span>Completed 2025-2026</span></div></div>
-        </div>
-
-        <div class="signal-grid">
-          <article class="signal"><strong>7/8</strong><span>School streets have Community Safety Zone coverage in the completed assessment.</span></article>
-          <article class="signal"><strong>1</strong><span>School fronts a high-volume arterial route and needs extra traffic-risk attention.</span></article>
-          <article class="signal"><strong>2</strong><span>Schools are flagged near a documented collision corridor in the research notes.</span></article>
         </div>
 
         <div class="dashboard-grid">
@@ -1668,26 +1620,10 @@
             <div class="address">Higher scores mean the route is easier and safer. Lower scores show priority follow-up.</div>
             <div class="score-list" id="schoolScoreList"></div>
           </article>
-          <article class="chart-panel">
-            <h3>Assessment visuals</h3>
-            <div class="address">Quick visual breakdowns show the project coverage and safety-zone status.</div>
-            <div class="visual-split">
-              <div class="donut-block">
-                <div class="donut" style="--slice-a:25%;--slice-b:50%"><strong>8</strong></div>
-                <ul class="legend-list">
-                  <li><span class="legend-dot" style="--dot:var(--green)"></span>2 high schools</li>
-                  <li><span class="legend-dot" style="--dot:var(--teal)"></span>2 middle schools</li>
-                  <li><span class="legend-dot" style="--dot:var(--amber)"></span>4 JK-8 schools</li>
-                </ul>
-              </div>
-              <div class="donut-block">
-                <div class="donut" style="--slice-a:87.5%;--slice-b:87.5%"><strong>7/8</strong></div>
-                <ul class="legend-list">
-                  <li><span class="legend-dot" style="--dot:var(--green)"></span>Covered by safety-zone signal</li>
-                  <li><span class="legend-dot" style="--dot:var(--amber)"></span>Needs extra frontage review</li>
-                </ul>
-              </div>
-            </div>
+          <article class="chart-panel school-detail-card">
+            <h3 id="schoolDetailTitle">School analysis</h3>
+            <div class="address" id="schoolDetailIntro">Detailed route parameters for the selected school.</div>
+            <div id="schoolDetailPanel"></div>
           </article>
         </div>
 
@@ -1698,41 +1634,16 @@
             <div class="factor-list" id="schoolFactorList"></div>
           </article>
           <article class="chart-panel">
-            <h3>Assessment timeline</h3>
-            <div class="address">The project was completed from Oct 2025 to Feb 2026, covering regular travel and winter conditions.</div>
+            <h3>Completed assessment summary</h3>
+            <div class="address">Simple highlights from the Oct 2025 to Feb 2026 school-route review.</div>
             <div class="timeline-mini">
-              <article><b>Oct</b><div><strong>Baseline route scan</strong><span>Sidewalks, crossings, drop-off edges, and school frontage conditions were reviewed before winter weather.</span></div></article>
-              <article><b>Nov-Dec</b><div><strong>Dawn and dismissal checks</strong><span>Lighting, vehicle-student conflict, and crossing visibility were assessed during darker travel periods.</span></div></article>
-              <article><b>Jan-Feb</b><div><strong>Winter route checks</strong><span>Snow/ice clearance, drainage, and accessible pathway conditions were included in the final rating.</span></div></article>
+              <article><b>11/18</b><div><strong>Safety-zone coverage</strong><span>Confirmed Community Safety Zone signal in the completed review.</span></div></article>
+              <article><b>9</b><div><strong>Route factors</strong><span>Each school was checked using the same safety and access factors.</span></div></article>
+              <article><b>3.49</b><div><strong>Average route score</strong><span>The overall average gives a simple benchmark for comparing schools.</span></div></article>
             </div>
           </article>
         </div>
 
-        <div class="school-table-block">
-          <div class="section-head">
-            <div>
-              <div class="kicker">Data table</div>
-              <h2>School comparison table</h2>
-              <p>Scores summarize the completed route assessment and identify the schools and factors that need the most follow-up attention.</p>
-            </div>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Rank</th>
-                  <th>School</th>
-                  <th>Type</th>
-                  <th>Route index</th>
-                  <th>Weakest factor</th>
-                  <th>Lowest score</th>
-                  <th>Address</th>
-                </tr>
-              </thead>
-              <tbody id="schoolTableBody"></tbody>
-            </table>
-          </div>
-        </div>
       </section>
       </div>
 
@@ -2034,7 +1945,7 @@
       },
       schoolRoutes: {
         title: "L7A Schools Safe Route Assessment",
-        copy: "This completed Oct 2025-Feb 2026 project rates how difficult and safe it is for students to physically get to and from L7A middle and high schools."
+        copy: "This completed Oct 2025-Feb 2026 project rates how difficult and safe it is for students and families to get to and from L7A schools."
       }
     };
 
@@ -2089,7 +2000,7 @@
         grades: "9-12",
         address: "275 Brisdale Drive, Brampton, ON",
         enrolment: "~2,000",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Brisdale Dr",
         scores: { sidewalk: 4, crossing: 3, traffic: 3, safetyZone: 4, dropoff: 2, lighting: 3, distance: 3, collision: 4, winter: 3 }
       },
       {
@@ -2099,7 +2010,7 @@
         grades: "9-12",
         address: "10750 Chinguacousy Road, Brampton, ON",
         enrolment: "~1,890",
-        safetyZone: "No direct frontage zone",
+        safetyZone: "No direct zone - fronts Chinguacousy Rd",
         scores: { sidewalk: 3, crossing: 3, traffic: 2, safetyZone: 2, dropoff: 2, lighting: 3, distance: 3, collision: 2, winter: 3 }
       },
       {
@@ -2109,7 +2020,7 @@
         grades: "6-8",
         address: "83 McCrimmon Drive, Brampton, ON",
         enrolment: "~970",
-        safetyZone: "Yes",
+        safetyZone: "Yes - McCrimmon Dr",
         scores: { sidewalk: 4, crossing: 3, traffic: 3, safetyZone: 4, dropoff: 3, lighting: 3, distance: 4, collision: 2, winter: 4 }
       },
       {
@@ -2119,52 +2030,152 @@
         grades: "6-8",
         address: "236 Queen Mary Drive, Brampton, ON",
         enrolment: "~700",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Queen Mary Dr",
         scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
       },
       {
         name: "Mount Pleasant Village Public School",
-        type: "Elementary/Middle",
+        type: "Elementary/Middle (JK-8)",
         board: "Peel DSB",
         grades: "JK-8",
         address: "100 Commuter Drive, Brampton, ON",
         enrolment: "~600",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Commuter Dr",
         scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
       },
       {
         name: "Tribune Drive Public School",
-        type: "Elementary/Middle",
+        type: "Elementary/Middle (JK-8)",
         board: "Peel DSB",
         grades: "JK-8",
         address: "30 Tribune Drive, Brampton, ON",
         enrolment: "~550",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Tribune Dr",
         scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
       },
       {
         name: "Aylesbury Public School",
-        type: "Elementary/Middle",
+        type: "Elementary/Middle (JK-8)",
         board: "Peel DSB",
         grades: "JK-8",
         address: "25 Aylesbury Drive, Brampton, ON",
         enrolment: "~500",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Aylesbury Dr",
         scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
       },
       {
         name: "Guardian Angels Catholic Elementary School",
-        type: "Elementary/Middle",
+        type: "Elementary/Middle (JK-8)",
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "62 Heatherdale Drive, Brampton, ON",
         enrolment: "~520",
-        safetyZone: "Yes",
+        safetyZone: "Yes - Heatherdale Dr",
         scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "St. Lucy Catholic Elementary School",
+        type: "Elementary/Middle (JK-8)",
+        board: "Dufferin-Peel CDSB",
+        grades: "JK-8",
+        address: "25 Kanata Road, Brampton, ON",
+        enrolment: "~500",
+        safetyZone: "Not verified in this pass",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "St. Angela Merici Catholic Elementary School",
+        type: "Elementary/Middle (JK-8)",
+        board: "Dufferin-Peel CDSB",
+        grades: "JK-8",
+        address: "83 Edenbrook Hill Drive, Brampton, ON",
+        enrolment: "~520",
+        safetyZone: "Yes - Edenbrook Hill Dr",
+        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "St. Aidan Catholic Elementary School",
+        type: "Elementary/Middle (JK-8)",
+        board: "Dufferin-Peel CDSB",
+        grades: "JK-8",
+        address: "34 Buick Boulevard, Brampton, ON",
+        enrolment: "~485",
+        safetyZone: "Not verified in this pass",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "St. Josephine Bakhita Catholic Elementary School",
+        type: "Elementary/Middle (JK-8)",
+        board: "Dufferin-Peel CDSB",
+        grades: "JK-8",
+        address: "430 Van Kirk Drive, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "Not verified in this pass",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "St. Bonaventure Catholic Elementary School",
+        type: "Elementary/Middle (JK-8)",
+        board: "Dufferin-Peel CDSB",
+        grades: "JK-8",
+        address: "35 McCrimmon Drive, Brampton, ON",
+        enrolment: "~414",
+        safetyZone: "Yes - McCrimmon Dr",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 3, winter: 3 }
+      },
+      {
+        name: "Brisdale Public School",
+        type: "Elementary",
+        board: "Peel DSB",
+        grades: "JK-5",
+        address: "370 Brisdale Drive, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "Yes - Brisdale Dr",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 3, winter: 3 }
+      },
+      {
+        name: "Burnt Elm Public School",
+        type: "Elementary",
+        board: "Peel DSB",
+        grades: "JK-5",
+        address: "85 Burnt Elm Drive, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "Not verified in this pass",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "Nelson Mandela Public School",
+        type: "Elementary",
+        board: "Peel DSB",
+        grades: "JK-5",
+        address: "10125 Chinguacousy Road, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "No direct zone - fronts Chinguacousy Rd arterial",
+        scores: { sidewalk: 3, crossing: 4, traffic: 2, safetyZone: 2, dropoff: 3, lighting: 3, distance: 3, collision: 2, winter: 3 }
+      },
+      {
+        name: "Rowntree Public School",
+        type: "Elementary",
+        board: "Peel DSB",
+        grades: "JK-6",
+        address: "254 Queen Mary Drive, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "Yes - Queen Mary Dr",
+        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+      },
+      {
+        name: "Worthington Public School",
+        type: "Elementary",
+        board: "Peel DSB",
+        grades: "JK-6",
+        address: "71 Worthington Avenue, Brampton, ON",
+        enrolment: "Not publicly listed",
+        safetyZone: "Not verified in this pass",
+        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
       }
     ];
 
-    const PLAN = [
+    const PARK_PLAN = [
       ["01", "Define Park Scope", "Select Brampton parks across neighbourhood, destination, high-traffic, and school-adjacent contexts.", "Complete"],
       ["02", "Design Methodology", "Create a repeatable cleanliness and conditions score so park observations can be compared fairly.", "Complete"],
       ["03", "Collect Park Data", "Review parks from February 2026 to now, recording scores, notes, and check-in evidence.", "Complete"],
@@ -2177,12 +2188,26 @@
       ["10", "Expand CiviqPulse", "Prepare future dashboards for youth employment and food accessibility projects.", "Upcoming"]
     ];
 
+    const SCHOOL_PLAN = [
+      ["01", "Define School Scope", "Select all 18 L7A schools and review the routes students and families use most often.", "Complete"],
+      ["02", "Choose Safety Factors", "Use 9 simple factors covering sidewalks, crossings, traffic, drop-off, lighting, busing, collision history, and winter clearing.", "Complete"],
+      ["03", "Collect Route Details", "Record school addresses, route conditions, safety-zone signals, and school-frontage concerns.", "Complete"],
+      ["04", "Rate Each School", "Score every school on the same 1-5 scale so results can be compared fairly.", "Complete"],
+      ["05", "Check Weak Spots", "Identify each school's lowest-scoring factor and main route concern.", "Complete"],
+      ["06", "Compare Schools", "Rank schools by route score and show which routes need the most attention.", "Complete"],
+      ["07", "Build Visual Dashboard", "Create simple cards, bars, and school-level analysis views for the completed assessment.", "Complete"],
+      ["08", "Summarize Findings", "Write clear findings that students, families, and community members can understand quickly.", "Complete"],
+      ["09", "Prepare Follow-Up", "Keep the completed project ready for future school, city, or community conversations.", "Complete"],
+      ["10", "Archive Project", "Store the L7A Schools Safe Route Assessment as a completed CiviqPulse research project.", "Complete"]
+    ];
+
     const state = {
       parks: [],
       filtered: [],
       selectedZone: "all",
       selectedPark: null,
       selectedProject: "parks",
+      selectedSchool: "",
       map: { scale: 1, x: 0, y: 0, dragging: false, startX: 0, startY: 0 }
     };
 
@@ -2293,6 +2318,12 @@
     function schoolFactorAverage(key) {
       const values = SCHOOL_ROUTES.map(school => school.scores[key]);
       return values.reduce((sum, value) => sum + value, 0) / values.length;
+    }
+
+    function schoolRows() {
+      return SCHOOL_ROUTES
+        .map(school => ({ ...school, index: schoolIndex(school), lowest: schoolLowestFactor(school) }))
+        .sort((a, b) => b.index - a.index || a.name.localeCompare(b.name));
     }
 
     function buildParks(ratings, checkins) {
@@ -2406,10 +2437,9 @@
     }
 
     function renderSchoolDashboard() {
-      const rows = SCHOOL_ROUTES
-        .map(school => ({ ...school, index: schoolIndex(school), lowest: schoolLowestFactor(school) }))
-        .sort((a, b) => a.index - b.index || a.name.localeCompare(b.name));
+      const rows = schoolRows();
       const avg = rows.reduce((sum, school) => sum + school.index, 0) / rows.length;
+      if (!rows.some(school => school.name === state.selectedSchool)) state.selectedSchool = rows[0]?.name || "";
       $("schoolStatCount").textContent = SCHOOL_ROUTES.length;
       $("schoolStatAverage").textContent = avg.toFixed(2);
       $("cardSchoolCount").textContent = `${SCHOOL_ROUTES.length} schools`;
@@ -2417,17 +2447,21 @@
         const color = colorForRouteScore(school.index);
         const width = Math.max(6, Math.min(100, school.index * 20));
         return `
-          <article class="score-card">
+          <button class="score-card ${state.selectedSchool === school.name ? "active" : ""}" data-school="${escapeHtml(school.name)}">
             <div>
               <strong>${escapeHtml(school.name)}</strong>
               <span>${escapeHtml(school.type)} &middot; Weakest: ${escapeHtml(school.lowest.label)} (${school.lowest.value})</span>
               <div class="score-track"><div class="score-fill" style="--bar-width:${width}%;--bar-color:${color}"></div></div>
             </div>
             <div class="route-score" style="--score-color:${color}">${school.index.toFixed(2)}</div>
-          </article>
+          </button>
         `;
       }).join("");
+      renderSchoolDetail();
+      renderSchoolFactorAverages();
+    }
 
+    function renderSchoolFactorAverages() {
       const factorRows = SCHOOL_FACTORS
         .map(([key, label]) => ({ key, label, avg: schoolFactorAverage(key) }))
         .sort((a, b) => a.avg - b.avg || a.label.localeCompare(b.label));
@@ -2442,18 +2476,35 @@
           </article>
         `;
       }).join("");
+    }
 
-      $("schoolTableBody").innerHTML = rows.map((school, index) => `
-        <tr>
-          <td><span class="ranking" style="--score-color:${colorForRouteScore(school.index)}">${index + 1}</span></td>
-          <td><strong>${escapeHtml(school.name)}</strong><br><span>${escapeHtml(school.board)} &middot; ${escapeHtml(school.grades)} &middot; ${escapeHtml(school.enrolment)}</span></td>
-          <td>${escapeHtml(school.type)}</td>
-          <td><strong>${school.index.toFixed(2)}</strong></td>
-          <td>${escapeHtml(school.lowest.label)}</td>
-          <td>${school.lowest.value}</td>
-          <td>${escapeHtml(school.address)}</td>
-        </tr>
-      `).join("");
+    function renderSchoolDetail() {
+      const rows = schoolRows();
+      const school = rows.find(item => item.name === state.selectedSchool) || rows[0];
+      if (!school) return;
+      const color = colorForRouteScore(school.index);
+      $("schoolDetailTitle").textContent = school.name;
+      $("schoolDetailIntro").textContent = school.address;
+      $("schoolDetailPanel").innerHTML = `
+        <div class="metric-strip detail-grid school-detail-metrics">
+          <div class="mini"><strong>${school.index.toFixed(2)}</strong><span>Route index</span></div>
+          <div class="mini"><strong>${escapeHtml(school.lowest.value)}</strong><span>Lowest score</span></div>
+        </div>
+        <div class="school-factor-detail">
+          ${SCHOOL_FACTORS.map(([key, label]) => {
+            const value = school.scores[key];
+            const width = Math.max(6, Math.min(100, value * 20));
+            const barColor = colorForRouteScore(value);
+            return `
+              <div class="bar-row">
+                <div class="bar-label">${escapeHtml(label)}</div>
+                <div class="bar-track"><div class="bar-fill" style="--bar-width:${width}%;--bar-color:${barColor}"></div></div>
+                <div class="bar-value">${value}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
     }
 
     function renderZoneControls() {
@@ -2485,14 +2536,12 @@
 
     function renderRankings() {
       if (state.selectedProject === "schoolRoutes") {
-        const rows = SCHOOL_ROUTES
-          .map(school => ({ ...school, index: schoolIndex(school), lowest: schoolLowestFactor(school) }))
-          .sort((a, b) => a.index - b.index || a.name.localeCompare(b.name));
+        const rows = schoolRows();
         $("rankingTitle").textContent = "L7A Schools Safe Route Assessment table";
-        $("rankingCopy").textContent = "Lower Route Difficulty Index scores show schools and route conditions that need the most follow-up attention.";
+        $("rankingCopy").textContent = "Higher Route Difficulty Index scores appear first because they show the easier and safer school routes.";
         $("rankingHead").innerHTML = `
           <tr>
-            <th>Priority</th>
+            <th>Rank</th>
             <th>School</th>
             <th>Type</th>
             <th>Route index</th>
@@ -2546,7 +2595,8 @@
     }
 
     function renderTimeline() {
-      $("timeline").innerHTML = PLAN.map(([num, title, desc, status]) => {
+      const plan = state.selectedProject === "schoolRoutes" ? SCHOOL_PLAN : PARK_PLAN;
+      $("timeline").innerHTML = plan.map(([num, title, desc, status]) => {
         const statusClass = status === "Complete" ? "done" : status === "Active" ? "active-status" : "next";
         return `
           <article class="phase">
@@ -2569,6 +2619,12 @@
       $("projectCards").addEventListener("click", (event) => {
         const card = event.target.closest(".project-card");
         if (card) setProject(card.dataset.project);
+      });
+      $("schoolScoreList").addEventListener("click", (event) => {
+        const card = event.target.closest(".score-card");
+        if (!card) return;
+        state.selectedSchool = card.dataset.school;
+        renderSchoolDashboard();
       });
       $("zoneStrip").addEventListener("click", (event) => {
         const chip = event.target.closest(".zone-chip");
@@ -2610,6 +2666,7 @@
         link.classList.toggle("active", link.dataset.nav === target);
       });
       if (plan) {
+        renderTimeline();
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
@@ -2649,6 +2706,7 @@
       $("parkDataView").hidden = !isParks;
       $("projectPlaceholder").hidden = isParks || isSchool;
       renderRankings();
+      renderTimeline();
       if (isSchool) {
         renderSchoolDashboard();
         if (options.scroll !== false) $("schoolDataView").scrollIntoView({ behavior: "smooth", block: "start" });
