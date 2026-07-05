@@ -740,18 +740,29 @@
     .park-title {
       color: var(--navy);
       font-weight: 850;
+    }
+
+    .park-title-line {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .park-zone {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 850;
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .park-sub {
+      display: block;
       margin-top: 4px;
       color: var(--muted);
       font-size: 12px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      line-height: 1.35;
     }
 
     .crowd {
@@ -1604,13 +1615,13 @@
           <div>
             <div class="kicker">Completed dashboard</div>
             <h2>L7A Schools Safe Route Assessment</h2>
-            <p>This completed assessment rates 18 L7A schools across 9 safe-route factors on a 1-5 scale, where 5 means easier and safer for students and families.</p>
+            <p>This completed assessment rates 18 L7A schools across 9 safe-route factors on a 1-10 scale, where 10 means easier and safer for students and families.</p>
           </div>
         </div>
         <div class="snapshot-strip">
           <div class="snapshot-cell"><div><strong id="schoolStatCount">18</strong><span>Schools reviewed</span></div></div>
           <div class="snapshot-cell"><div><strong>9</strong><span>Route factors</span></div></div>
-          <div class="snapshot-cell"><div><strong id="schoolStatAverage">3.49</strong><span>Avg. route index</span></div></div>
+          <div class="snapshot-cell"><div><strong id="schoolStatAverage">7.00</strong><span>Avg. route index</span></div></div>
           <div class="snapshot-cell"><div><strong>Oct-Feb</strong><span>Completed 2025-2026</span></div></div>
         </div>
 
@@ -1635,11 +1646,13 @@
           </article>
           <article class="chart-panel">
             <h3>Completed assessment summary</h3>
-            <div class="address">Simple highlights from the Oct 2025 to Feb 2026 school-route review.</div>
+            <div class="address">Month-wise actions completed during the Oct 2025 to Feb 2026 school-route review.</div>
             <div class="timeline-mini">
-              <article><b>11/18</b><div><strong>Safety-zone coverage</strong><span>Confirmed Community Safety Zone signal in the completed review.</span></div></article>
-              <article><b>9</b><div><strong>Route factors</strong><span>Each school was checked using the same safety and access factors.</span></div></article>
-              <article><b>3.49</b><div><strong>Average route score</strong><span>The overall average gives a simple benchmark for comparing schools.</span></div></article>
+              <article><b>Oct</b><div><strong>Project setup</strong><span>Confirmed the L7A school list, route factors, and workbook structure.</span></div></article>
+              <article><b>Nov</b><div><strong>Route research</strong><span>Reviewed school addresses, road types, safety-zone status, and board details.</span></div></article>
+              <article><b>Dec</b><div><strong>Scoring pass</strong><span>Applied the same 1-10 rubric across all 18 schools.</span></div></article>
+              <article><b>Jan</b><div><strong>Winter review</strong><span>Checked lighting, snow-clearing priority, drop-off pressure, and collision history.</span></div></article>
+              <article><b>Feb</b><div><strong>Dashboard closeout</strong><span>Ranked schools, summarized weak spots, and prepared the completed project page.</span></div></article>
             </div>
           </article>
         </div>
@@ -1810,8 +1823,8 @@
               <div class="mini"><strong>Data</strong><span>Source files</span></div>
             </div>
             <ul class="thoughts">
-              <li>Brampton Parks Cleanliness Analytics</li>
               <li>L7A Schools Safe Route Assessment</li>
+              <li>Brampton Parks Cleanliness Analytics</li>
               <li>Youth Employment Dashboard</li>
               <li>Food Accessibility Analysis</li>
             </ul>
@@ -1999,9 +2012,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "9-12",
         address: "275 Brisdale Drive, Brampton, ON",
+        postal: "L7A 3C7",
         enrolment: "~2,000",
-        safetyZone: "Yes - Brisdale Dr",
-        scores: { sidewalk: 4, crossing: 3, traffic: 3, safetyZone: 4, dropoff: 2, lighting: 3, distance: 3, collision: 4, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 6, crossing: 4, traffic: 6, safetyZone: 8, dropoff: 3, lighting: 6, distance: 6, collision: 9, winter: 8 }
       },
       {
         name: "Fletcher's Meadow Secondary School",
@@ -2009,9 +2024,11 @@
         board: "Peel DSB",
         grades: "9-12",
         address: "10750 Chinguacousy Road, Brampton, ON",
+        postal: "L7A 2Z7",
         enrolment: "~1,890",
-        safetyZone: "No direct zone - fronts Chinguacousy Rd",
-        scores: { sidewalk: 3, crossing: 3, traffic: 2, safetyZone: 2, dropoff: 2, lighting: 3, distance: 3, collision: 2, winter: 3 }
+        street: "Arterial",
+        safetyZone: "No (nearest CSZ ~2 km away)",
+        scores: { sidewalk: 6, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 3, lighting: 8, distance: 8, collision: 3, winter: 8 }
       },
       {
         name: "McCrimmon Middle School",
@@ -2019,9 +2036,11 @@
         board: "Peel DSB",
         grades: "6-8",
         address: "83 McCrimmon Drive, Brampton, ON",
+        postal: "L7A 2Z3",
         enrolment: "~970",
-        safetyZone: "Yes - McCrimmon Dr",
-        scores: { sidewalk: 4, crossing: 3, traffic: 3, safetyZone: 4, dropoff: 3, lighting: 3, distance: 4, collision: 2, winter: 4 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 7, crossing: 6, traffic: 6, safetyZone: 8, dropoff: 6, lighting: 6, distance: 8, collision: 6, winter: 8 }
       },
       {
         name: "Cheyne Middle School",
@@ -2029,9 +2048,11 @@
         board: "Peel DSB",
         grades: "6-8",
         address: "236 Queen Mary Drive, Brampton, ON",
+        postal: "L7A 3L3",
         enrolment: "~700",
-        safetyZone: "Yes - Queen Mary Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 7, crossing: 6, traffic: 6, safetyZone: 8, dropoff: 6, lighting: 6, distance: 8, collision: 9, winter: 8 }
       },
       {
         name: "Mount Pleasant Village Public School",
@@ -2039,9 +2060,11 @@
         board: "Peel DSB",
         grades: "JK-8",
         address: "100 Commuter Drive, Brampton, ON",
+        postal: "L7A 0P7",
         enrolment: "~600",
-        safetyZone: "Yes - Commuter Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local (GO-station commuter route)",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 6, traffic: 7, safetyZone: 8, dropoff: 7, lighting: 6, distance: 8, collision: 9, winter: 6 }
       },
       {
         name: "Tribune Drive Public School",
@@ -2049,9 +2072,11 @@
         board: "Peel DSB",
         grades: "JK-8",
         address: "30 Tribune Drive, Brampton, ON",
+        postal: "L7A 0X5",
         enrolment: "~550",
-        safetyZone: "Yes - Tribune Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 7, traffic: 6, safetyZone: 8, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 8 }
       },
       {
         name: "Aylesbury Public School",
@@ -2059,9 +2084,11 @@
         board: "Peel DSB",
         grades: "JK-8",
         address: "25 Aylesbury Drive, Brampton, ON",
+        postal: "L7A 0V3",
         enrolment: "~500",
-        safetyZone: "Yes - Aylesbury Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 6, traffic: 8, safetyZone: 8, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 6 }
       },
       {
         name: "Guardian Angels Catholic Elementary School",
@@ -2069,9 +2096,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "62 Heatherdale Drive, Brampton, ON",
+        postal: "L7A 2H4",
         enrolment: "~520",
-        safetyZone: "Yes - Heatherdale Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 6, traffic: 8, safetyZone: 8, dropoff: 8, lighting: 6, distance: 6, collision: 9, winter: 6 }
       },
       {
         name: "St. Lucy Catholic Elementary School",
@@ -2079,9 +2108,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "25 Kanata Road, Brampton, ON",
+        postal: "L7A 3R2",
         enrolment: "~500",
-        safetyZone: "Not verified in this pass",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Not verified",
+        scores: { sidewalk: 8, crossing: 6, traffic: 8, safetyZone: 5, dropoff: 8, lighting: 6, distance: 6, collision: 9, winter: 6 }
       },
       {
         name: "St. Angela Merici Catholic Elementary School",
@@ -2089,9 +2120,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "83 Edenbrook Hill Drive, Brampton, ON",
+        postal: "L7A 2N7",
         enrolment: "~520",
-        safetyZone: "Yes - Edenbrook Hill Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 7, traffic: 6, safetyZone: 8, dropoff: 8, lighting: 6, distance: 6, collision: 9, winter: 8 }
       },
       {
         name: "St. Aidan Catholic Elementary School",
@@ -2099,9 +2132,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "34 Buick Boulevard, Brampton, ON",
+        postal: "L7A 3B9",
         enrolment: "~485",
-        safetyZone: "Not verified in this pass",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Not verified",
+        scores: { sidewalk: 8, crossing: 6, traffic: 8, safetyZone: 5, dropoff: 8, lighting: 6, distance: 6, collision: 9, winter: 6 }
       },
       {
         name: "St. Josephine Bakhita Catholic Elementary School",
@@ -2109,9 +2144,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "430 Van Kirk Drive, Brampton, ON",
+        postal: "L7A 0J2",
         enrolment: "Not publicly listed",
-        safetyZone: "Not verified in this pass",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Not verified",
+        scores: { sidewalk: 8, crossing: 6, traffic: 8, safetyZone: 5, dropoff: 8, lighting: 6, distance: 6, collision: 9, winter: 6 }
       },
       {
         name: "St. Bonaventure Catholic Elementary School",
@@ -2119,9 +2156,11 @@
         board: "Dufferin-Peel CDSB",
         grades: "JK-8",
         address: "35 McCrimmon Drive, Brampton, ON",
+        postal: "L7A 2Z5",
         enrolment: "~414",
-        safetyZone: "Yes - McCrimmon Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 3, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 8, crossing: 7, traffic: 6, safetyZone: 8, dropoff: 8, lighting: 6, distance: 6, collision: 6, winter: 8 }
       },
       {
         name: "Brisdale Public School",
@@ -2129,9 +2168,11 @@
         board: "Peel DSB",
         grades: "JK-5",
         address: "370 Brisdale Drive, Brampton, ON",
+        postal: "L7A 3K7",
         enrolment: "Not publicly listed",
-        safetyZone: "Yes - Brisdale Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 3, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 9, crossing: 7, traffic: 6, safetyZone: 8, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 8 }
       },
       {
         name: "Burnt Elm Public School",
@@ -2139,9 +2180,11 @@
         board: "Peel DSB",
         grades: "JK-5",
         address: "85 Burnt Elm Drive, Brampton, ON",
+        postal: "L7A 1T8",
         enrolment: "Not publicly listed",
-        safetyZone: "Not verified in this pass",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Not verified",
+        scores: { sidewalk: 9, crossing: 6, traffic: 8, safetyZone: 5, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 6 }
       },
       {
         name: "Nelson Mandela Public School",
@@ -2149,9 +2192,11 @@
         board: "Peel DSB",
         grades: "JK-5",
         address: "10125 Chinguacousy Road, Brampton, ON",
+        postal: "L7A 3Z6",
         enrolment: "Not publicly listed",
-        safetyZone: "No direct zone - fronts Chinguacousy Rd arterial",
-        scores: { sidewalk: 3, crossing: 4, traffic: 2, safetyZone: 2, dropoff: 3, lighting: 3, distance: 3, collision: 2, winter: 3 }
+        street: "Arterial",
+        safetyZone: "No (fronts arterial directly)",
+        scores: { sidewalk: 9, crossing: 9, traffic: 3, safetyZone: 3, dropoff: 8, lighting: 8, distance: 8, collision: 3, winter: 8 }
       },
       {
         name: "Rowntree Public School",
@@ -2159,9 +2204,11 @@
         board: "Peel DSB",
         grades: "JK-6",
         address: "254 Queen Mary Drive, Brampton, ON",
+        postal: "L7A 3L6",
         enrolment: "Not publicly listed",
-        safetyZone: "Yes - Queen Mary Dr",
-        scores: { sidewalk: 4, crossing: 4, traffic: 4, safetyZone: 4, dropoff: 4, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Collector",
+        safetyZone: "Yes",
+        scores: { sidewalk: 9, crossing: 7, traffic: 6, safetyZone: 8, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 8 }
       },
       {
         name: "Worthington Public School",
@@ -2169,9 +2216,11 @@
         board: "Peel DSB",
         grades: "JK-6",
         address: "71 Worthington Avenue, Brampton, ON",
+        postal: "L7A 1N9",
         enrolment: "Not publicly listed",
-        safetyZone: "Not verified in this pass",
-        scores: { sidewalk: 4, crossing: 4, traffic: 3, safetyZone: 3, dropoff: 3, lighting: 3, distance: 4, collision: 4, winter: 3 }
+        street: "Local",
+        safetyZone: "Not verified",
+        scores: { sidewalk: 9, crossing: 6, traffic: 8, safetyZone: 5, dropoff: 8, lighting: 6, distance: 8, collision: 9, winter: 6 }
       }
     ];
 
@@ -2192,7 +2241,7 @@
       ["01", "Define School Scope", "Select all 18 L7A schools and review the routes students and families use most often.", "Complete"],
       ["02", "Choose Safety Factors", "Use 9 simple factors covering sidewalks, crossings, traffic, drop-off, lighting, busing, collision history, and winter clearing.", "Complete"],
       ["03", "Collect Route Details", "Record school addresses, route conditions, safety-zone signals, and school-frontage concerns.", "Complete"],
-      ["04", "Rate Each School", "Score every school on the same 1-5 scale so results can be compared fairly.", "Complete"],
+      ["04", "Rate Each School", "Score every school on the same 1-10 scale so results can be compared fairly.", "Complete"],
       ["05", "Check Weak Spots", "Identify each school's lowest-scoring factor and main route concern.", "Complete"],
       ["06", "Compare Schools", "Rank schools by route score and show which routes need the most attention.", "Complete"],
       ["07", "Build Visual Dashboard", "Create simple cards, bars, and school-level analysis views for the completed assessment.", "Complete"],
@@ -2265,9 +2314,9 @@
     }
 
     function colorForRouteScore(score) {
-      if (score >= 3.7) return getCss("--green");
-      if (score >= 3.2) return getCss("--teal");
-      if (score >= 2.8) return getCss("--amber");
+      if (score >= 7.5) return getCss("--green");
+      if (score >= 7) return getCss("--teal");
+      if (score >= 6) return getCss("--amber");
       return getCss("--red");
     }
 
@@ -2445,7 +2494,7 @@
       $("cardSchoolCount").textContent = `${SCHOOL_ROUTES.length} schools`;
       $("schoolScoreList").innerHTML = rows.map(school => {
         const color = colorForRouteScore(school.index);
-        const width = Math.max(6, Math.min(100, school.index * 20));
+        const width = Math.max(6, Math.min(100, school.index * 10));
         return `
           <button class="score-card ${state.selectedSchool === school.name ? "active" : ""}" data-school="${escapeHtml(school.name)}">
             <div>
@@ -2467,11 +2516,11 @@
         .sort((a, b) => a.avg - b.avg || a.label.localeCompare(b.label));
       $("schoolFactorList").innerHTML = factorRows.map(factor => {
         const color = colorForRouteScore(factor.avg);
-        const width = Math.max(6, Math.min(100, factor.avg * 20));
+        const width = Math.max(6, Math.min(100, factor.avg * 10));
         return `
           <article class="factor-row">
             <strong>${escapeHtml(factor.label)}</strong>
-            <span>Average score: ${factor.avg.toFixed(2)} / 5</span>
+            <span>Average score: ${factor.avg.toFixed(2)} / 10</span>
             <div class="factor-track"><div class="factor-fill" style="--bar-width:${width}%;--bar-color:${color}"></div></div>
           </article>
         `;
@@ -2493,7 +2542,7 @@
         <div class="school-factor-detail">
           ${SCHOOL_FACTORS.map(([key, label]) => {
             const value = school.scores[key];
-            const width = Math.max(6, Math.min(100, value * 20));
+            const width = Math.max(6, Math.min(100, value * 10));
             const barColor = colorForRouteScore(value);
             return `
               <div class="bar-row">
@@ -2526,8 +2575,8 @@
         <button class="park-row ${state.selectedPark?.id === park.id ? "active" : ""}" data-id="${park.id}">
           <span class="score-ring" style="--score:${park.score * 10};--score-color:${park.color}">${park.score.toFixed(1)}</span>
           <span>
-            <span class="park-title">${escapeHtml(park.name)}</span>
-            <span class="park-sub">${park.zone} · ${escapeHtml(park.address)}</span>
+            <span class="park-title-line"><span class="park-title">${escapeHtml(park.name)}</span><span class="park-zone">${park.zone}</span></span>
+            <span class="park-sub">${escapeHtml(park.address)}</span>
           </span>
         </button>
       `).join("");
