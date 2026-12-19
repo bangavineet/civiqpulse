@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://civiqpulse.ca/sitemap.xml
