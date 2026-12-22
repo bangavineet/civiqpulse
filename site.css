@@ -1475,7 +1475,7 @@ td strong { color: var(--navy); }
   font-size: 13px;
 }
 
-.footer-brand img {
+.footer-brand > img {
   width: 24px;
   height: 24px;
   object-fit: contain;
