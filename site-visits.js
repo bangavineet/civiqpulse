@@ -1,26 +1,40 @@
-// Each badge request increments one shared total for the live site.
+// The tab keeps its visit ID across reloads, links and history navigation.
 (() => {
-  if (location.hostname !== "civiqpulse.ca" && location.hostname !== "www.civiqpulse.ca") return;
+  if (!["civiqpulse.ca", "www.civiqpulse.ca"].includes(location.hostname)) return;
 
-  const badge = document.getElementById("visitBadge");
-  const registerVisit = () => {
-    const url = new URL("https://hits.sh/civiqpulse.ca/site-opens-202612.svg");
-    // Hits counts the request before rendering, so the first opening shows 1,438.
-    url.search = new URLSearchParams({
-      style: "flat-square",
-      label: " ",
-      extraCount: "1437",
-      color: "transparent",
-      labelColor: "transparent",
-      load: crypto.randomUUID()
-    }).toString();
-    badge.addEventListener("load", () => { badge.parentElement.hidden = false; }, { once: true });
+  async function showVisits() {
+    if (!("serviceWorker" in navigator)) return;
+    const workers = navigator.serviceWorker;
+    const visitKey = "civiqpulse.visitId";
+    const countedKey = "civiqpulse.countedVisit";
+    let id = sessionStorage.getItem(visitKey);
+    if (!id) {
+      id = crypto.randomUUID();
+      sessionStorage.setItem(visitKey, id);
+    }
+
+    await workers.register("/site-visits-worker.js");
+    await workers.ready;
+    if (!workers.controller) {
+      await new Promise(resolve => workers.addEventListener("controllerchange", resolve, { once: true }));
+    }
+
+    const badge = document.getElementById("visitBadge");
+    const url = new URL("/site-visit-count.svg", location.origin);
+    url.searchParams.set("visit", id);
+    if (sessionStorage.getItem(countedKey) === id) url.searchParams.set("read", "1");
+    badge.addEventListener("load", () => {
+      sessionStorage.setItem(countedKey, id);
+      badge.parentElement.hidden = false;
+    }, { once: true });
     badge.src = url.href;
-  };
+  }
 
+  // When storage or the worker is unavailable, avoid sending an untracked hit.
+  const start = () => showVisits().catch(() => {});
   if (document.prerendering) {
-    document.addEventListener("prerenderingchange", registerVisit, { once: true });
+    document.addEventListener("prerenderingchange", start, { once: true });
   } else {
-    registerVisit();
+    start();
   }
 })();
